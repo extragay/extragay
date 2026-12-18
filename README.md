@@ -1,4 +1,10 @@
-
-remaking this whole profile soon<br>
-hi im luke or kyle flw my <a href="https://github.com/buildermonyaoi">main</a><br>
-mind you: i follow anyone i come across i dont read bio so if you dont like spam alts then js block me
+<br>  
+  <table>
+    <tr> <td align="middle" width="10%" valign="middle" style="border-right: 1px solid #444; padding: 10px;">
+      <img src="https://file.garden/aLDFbcUbukO-dImp/image.jpg" width = 600 align = left>
+      <td>
+        testing
+      <td>
+hi i am luke or mark
+    </tr>
+  </table>
